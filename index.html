@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ChatBox</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- CHAT AREA -->
+<div class="chat-container">
+
+    <div class="welcome-wrapper">
+    <div class="welcome-card">
+
+        <img src="https://tse3.mm.bing.net/th/id/OIP.EyHiEKZWq_HhuUU-Lt3cGwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="welcome-img" alt="AI">
+
+        <h1>Muskan Kumari</h1>
+
+        <p class="subtitle">AI Chat Assistant 🤖</p>
+
+        <p class="welcome-text">
+            Hello 😊 Welcome to your smart AI ChatBox 🤝✨  
+            Ask anything and get instant answers.
+        </p>
+
+    </div>
+</div>
+
+</div>
+
+<!-- INPUT AREA -->
+<div class="prompt-area">
+
+    <!-- TEXT INPUT -->
+    <input type="text" id="prompt" placeholder="Write a message...">
+
+    <!-- SEND BUTTON -->
+    <button id="submit" title="Send">
+        <img src="search.png" alt="send">
+    </button>
+
+    <!-- IMAGE UPLOAD -->
+    <input type="file" id="imageInput" hidden>
+    <button id="imageBtn" title="Upload Image">
+        <img src="image-02-stroke-rounded (1).svg" alt="image">
+    </button>
+
+    <!-- 🎤 VOICE INPUT TOGGLE -->
+    <button onclick="toggleVoiceInput()" id="voiceInputBtn" title="Voice Input">
+        🎤
+    </button>
+
+    
+
+</div>
+
+<!-- JS FILE -->
+<script src="app.js"></script>
+
+<!-- MARKDOWN (optional AI response formatting) -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</body>
+</html>
